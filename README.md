@@ -32,13 +32,13 @@ I build production-ready web experiences - from first pixel to deployment - and 
 
 ## 🌟 Featured Work
 
-### [BensamStores](https://bensamstores.netlify.app/) — Fabric e-commerce storefront
+### [BensamStores](https://bensamstores.ng/) — Fabric e-commerce storefront
 A full-screen pinned scroll experience (GSAP/ScrollTrigger), complete cart context, and a full checkout flow - built with pixel-precise attention to a reference design.
 
 ### [Toyosi Olosunde](https://toyosee.netlify.app/) — Personal brand & portfolio site
 A Next.js App Router site with a full custom design system — Fraunces/Inter/IBM Plex Mono typography, a brass/ink/ivory color palette, a GSAP-powered loader, Radix UI tabs, and Motion-driven animations.
 
-### [D-Grace International Sports Consult](https://dgraceinternational.netlify.app/) - Multi-page consultancy site
+### [D-Grace International Sports Consult](https://dgraceinternational.com/) - Multi-page consultancy site
 A React Router v6 application with real client content, a glassmorphic pill navbar, accordion-based service cards, and a build-time SEO script for pre-rendered metadata.
 
 Other recent client work includes **Haumart Cleaning Services** (contact-form backend, performance optimization, Search Console setup) and **Aroma Worshippers Music Ministry** (SEO overhaul and structured data troubleshooting).
