@@ -19,7 +19,6 @@ I build production-ready web experiences - from first pixel to deployment - and 
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=fff)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=fff)
 
 - **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3
 - **Frameworks & Tools:** React, Next.js, Redux, Vite, Tailwind CSS, Zustand, Tanstack Query, Zod, Framer Motion, GSAP, Radix UI, Storybook, Gatsby
