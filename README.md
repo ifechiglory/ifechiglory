@@ -22,11 +22,10 @@ I build production-ready web experiences - from first pixel to deployment - and 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=fff)
 
 - **Languages:** JavaScript (ES6+), TypeScript, HTML5, CSS3
-- **Frameworks & Tools:** React, Next.js (App Router), Redux, Vite, Tailwind CSS, Zustand, Tanstack Query, Zod, Framer Motion, GSAP, Radix UI, Storybook, Gatsby
-- **Backend & Infra:** Cloudflare Pages Functions, Resend, Cloudflare KV, serverless contact forms
-- **SEO & Performance:** JSON-LD structured data, Google Search Console, sitemap infrastructure, build-time SEO scripts, WebP/responsive image pipelines
+- **Frameworks & Tools:** React, Next.js, Redux, Vite, Tailwind CSS, Zustand, Tanstack Query, Zod, Framer Motion, GSAP, Radix UI, Storybook, Gatsby
+- **SEO & Performance:** JSON-LD structured data, Google Search Console, sitemap infrastructure, WebP/responsive image pipelines
 - **Version Control:** Git & GitHub
-- **Other Skills:** Client-facing project delivery, UI/UX design systems, teaching & mentorship
+- **Other Skills:** Teaching & mentorship
 
 ---
 
@@ -35,7 +34,7 @@ I build production-ready web experiences - from first pixel to deployment - and 
 ### [BensamStores](https://bensamstores.ng/) — Fabric e-commerce storefront
 A full-screen pinned scroll experience (GSAP/ScrollTrigger), complete cart context, and a full checkout flow - built with pixel-precise attention to a reference design.
 
-### [Toyosi Olosunde](https://toyosee.netlify.app/) — Personal brand & portfolio site
+### [Toyosi Olosunde](http://toyosiolosunde.com/) — Personal brand & portfolio site
 A Next.js App Router site with a full custom design system — Fraunces/Inter/IBM Plex Mono typography, a brass/ink/ivory color palette, a GSAP-powered loader, Radix UI tabs, and Motion-driven animations.
 
 ### [D-Grace International Sports Consult](https://dgraceinternational.com/) - Multi-page consultancy site
